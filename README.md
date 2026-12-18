@@ -19,11 +19,11 @@
 
 ## Sobre mí
 
-Soy desarrollador de software y estudiante de **Tecnología en Desarrollo de Software (5.º semestre)**, con enfoque en **backend**. Desarrollo APIs REST con **Java y Spring Boot** aplicando principios SOLID, arquitectura limpia y el patrón DTO.
+Soy desarrollador de software y estudiante de **Tecnología en Desarrollo de Software**, con enfoque en **backend**. Desarrollo **APIs REST con Java y Spring Boot**, trabajo con bases de datos SQL y NoSQL y uso Docker para ejecutar mis aplicaciones y sus dependencias. Aplico principios SOLID y patrones de diseño, y uso Spring Security y JWT para gestionar el acceso por roles.
 
-Uso **Spring Security y JWT** para controlar el acceso por roles, **Spring Data JPA y Hibernate** para trabajar con MySQL, MariaDB y PostgreSQL, y **Docker Compose** para levantar aplicaciones y bases de datos. Estoy ampliando mis conocimientos en **React, AWS y DevOps** para avanzar hacia un perfil full stack.
+También desarrollo proyectos de **automatización de procesos, web scraping e integración de inteligencia artificial**. Disfruto convertir ideas en software funcional y aprender a medida que construyo.
 
-Tengo un promedio acumulado superior a **4.4 / 5.0** y planeo continuar con el ciclo profesional de **Ingeniería de Sistemas**.
+Estoy ampliando mis conocimientos en **React, AWS y DevOps** para avanzar hacia un perfil full stack y participar en el desarrollo de una aplicación desde la interfaz hasta el despliegue.
 
 <p align="center">
   <b>Español</b> (nativo) · <b>Inglés</b> (intermedio-básico)
