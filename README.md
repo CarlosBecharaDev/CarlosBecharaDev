@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=6DB33F&center=true&vCenter=true&width=500&lines=Backend+Developer+Java+%26+Spring+Boot;API+REST+%C2%B7+Spring+Security+%C2%B7+JWT;Bases+de+datos+relacionales+%C2%B7+Docker" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Backend+Developer+Java+%26+Spring+Boot;API+REST+%C2%B7+Spring+Security+%C2%B7+JWT;Bases+de+datos+relacionales+%C2%B7+Docker" alt="Typing SVG" />
 </p>
 
 <p align="center">
