@@ -19,15 +19,12 @@
 
 ## Sobre mí
 
-Soy estudiante de **Tecnología en Desarrollo de Software (5.º semestre)** apasionado por el backend. Construyo API REST robustas y seguras con **Java y Spring Boot**, aplicando principios SOLID, arquitectura limpia y buenas prácticas de ingeniería.
+Soy desarrollador de software y estudiante de **Tecnología en Desarrollo de Software (5.º semestre)**, con enfoque en **backend**. Desarrollo APIs REST con **Java y Spring Boot** aplicando principios SOLID, arquitectura limpia y el patrón DTO.
 
-- 🎓 Promedio acumulado **> 4.4 / 5.0** · Próximamente **Ingeniería de Sistemas** (ciclo profesional)
-- 🏗️ **principios SOLID, arquitectura limpia, patrones de diseño y patrón DTO** en cada proyecto
-- 🔒 Implemento **Spring Security + JWT** con control de acceso basado en roles
-- 🗄️ Modelo y persisto datos con **Spring Data JPA / Hibernate** sobre MySQL, MariaDB y PostgreSQL
-- 🐳 Contenerizo aplicaciones y bases de datos con **Docker y Docker Compose**
-- 📊 Aprendiendo continuamente **diagramas de clases, casos de uso y entidad-relación**; ingeniería de requisitos y metodologías de desarrollo
-  
+Uso **Spring Security y JWT** para controlar el acceso por roles, **Spring Data JPA y Hibernate** para trabajar con MySQL, MariaDB y PostgreSQL, y **Docker Compose** para levantar aplicaciones y bases de datos. Estoy ampliando mis conocimientos en **React, AWS y DevOps** para avanzar hacia un perfil full stack.
+
+Tengo un promedio acumulado superior a **4.4 / 5.0** y planeo continuar con el ciclo profesional de **Ingeniería de Sistemas**.
+
 <p align="center">
   <b>Español</b> (nativo) · <b>Inglés</b> (intermedio-básico)
 </p>
