@@ -134,11 +134,14 @@ Tengo un promedio acumulado superior a **4.4 / 5.0** y planeo continuar con el c
 
 ---
 
-## 🎓 Certificaciones
+## 🎓 Certificaciones y formación
 
-- 📜 **Universidad Java: de Cero a Experto** (+155 h) — Udemy, 2026
-- 🌐 **Introducción a Cisco Packet Tracer** — Cisco Networking Academy, 2026
-- 🤖 **Claude Code in Action** — Anthropic, jul. 2026 · ID: `8ez5krhm9fyp`
+- **[Universidad Java — Cero a Experto](https://www.udemy.com/certificate/UC-ae28475d-df47-4bbb-91b2-827a59a75f44/)** — Udemy · Más de 155 horas · jul. de 2026
+- **Desarrollo Backend con Node.js y MongoDB** — Servicio Nacional de Aprendizaje (SENA) · 48 horas · dic. de 2026
+- **[Introducción a la infraestructura en la nube: Descripción de los conceptos de la nube](https://learn.microsoft.com/api/achievements/share/es-es/CarlosMarioBecharaArias-9335/8MRN8XYW?sharingId=42DBB77B6F2F8747)** — Microsoft Learn · Ruta de aprendizaje · dic. de 2026
+- **[Introducción a la inteligencia artificial y los agentes generativos](https://learn.microsoft.com/api/achievements/share/es-es/CarlosMarioBecharaArias-9335/UZNGT7Z3?sharingId=42DBB77B6F2F8747)** — Microsoft Learn · Módulo · dic. de 2026
+
+[Ver todas las credenciales en LinkedIn](https://www.linkedin.com/in/carlosbechara/details/certifications/)
 
 ---
 
