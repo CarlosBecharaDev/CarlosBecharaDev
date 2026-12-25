@@ -31,7 +31,7 @@ Estoy ampliando mis conocimientos en **React, AWS y DevOps** para avanzar hacia 
 
 ---
 
-<h2 align="center">🛠️ Stack Tecnológico</h2>
+## Stack Tecnológico
 
 <h3 align="center">Backend</h3>
 
@@ -69,7 +69,7 @@ Estoy ampliando mis conocimientos en **React, AWS y DevOps** para avanzar hacia 
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CarlosBecharaDev&layout=compact&theme=github_dark&show_icons=true&count_private=true&include_all_commits=true&cache_seconds=86400" alt="Lenguajes más usados" />
@@ -82,12 +82,7 @@ Estoy ampliando mis conocimientos en **React, AWS y DevOps** para avanzar hacia 
 
 ---
 
-## 🎓 Certificaciones y formación
-
-- **[Universidad Java — Cero a Experto](https://www.udemy.com/certificate/UC-ae28475d-df47-4bbb-91b2-827a59a75f44/)** — Udemy · Más de 155 horas · jul. de 2026
-- **Desarrollo Backend con Node.js y MongoDB** — Servicio Nacional de Aprendizaje (SENA) · 48 horas · dic. de 2026
-- **[Introducción a la infraestructura en la nube: Descripción de los conceptos de la nube](https://learn.microsoft.com/api/achievements/share/es-es/CarlosMarioBecharaArias-9335/8MRN8XYW?sharingId=42DBB77B6F2F8747)** — Microsoft Learn · Ruta de aprendizaje · dic. de 2026
-- **[Introducción a la inteligencia artificial y los agentes generativos](https://learn.microsoft.com/api/achievements/share/es-es/CarlosMarioBecharaArias-9335/UZNGT7Z3?sharingId=42DBB77B6F2F8747)** — Microsoft Learn · Módulo · dic. de 2026
+## Certificaciones y formación
 
 [Ver todas las credenciales en LinkedIn](https://www.linkedin.com/in/carlosbechara/details/certifications/)
 
